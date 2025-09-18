@@ -248,10 +248,17 @@ body {
   .cta-button {
     align-self: center;
   }
+
+   .collage-section {
+    height: 130vh;
+  }
 }
 
 @media (max-width: 400px) {
   .image-collage img {
     height: 16vh;
+  }
+   .collage-section {
+    height: 100vh;
   }
 }
